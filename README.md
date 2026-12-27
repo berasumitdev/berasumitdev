@@ -1,3 +1,5 @@
+![A cosy room early in the morning: Sumit at the laptop with headphones on, books and plants on a shelf, a cat on the desk, and the city behind the window. Both sides turn into code characters.](banner.png)
+
 # Hey, I'm Sumit 👋
 Full Stack Software Engineer @ Aiquant Technologies <br/>
 React Native · Expo | MERN | System Design | Cardano Blockchain
