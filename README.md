@@ -19,6 +19,6 @@ Right now I'm leading the technical design and build of the 5am.Earth farmer app
 
 ## Let's Connect
 
-Open to full-stack, backend and mobile roles, freelance projects, collaboration, or a good dev conversation.
+Happy to talk about full-stack, backend and mobile work.
 <br/>
 [Portfolio](https://sumitbera.netlify.app) | [LinkedIn](https://linkedin.com/in/berasumit611) | [WhatsApp](https://wa.me/berasumit) | [Email](mailto:berasumit611@gmail.com) | [Resume](https://drive.google.com/file/d/13OaUO3EOhXpyr1qQa4YhZsH4NaQTVcLH/view?usp=drive_link)
