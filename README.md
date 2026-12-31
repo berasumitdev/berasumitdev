@@ -1,25 +1,11 @@
-# Hey, I'm Sumit 👨‍💻
+👨‍💻
 
-Full Stack Software Engineer <br/>
-React Native · Expo | MERN | System Design | Cardano Blockchain | Cloud | DevOps
+I'm Sumit, a **full stack software engineer (SDE 1) at Aiquant Technologies**. I build mobile apps, web apps, backend APIs and blockchain integrations, and I like being there for the whole journey: talking with stakeholders, planning, architecture, deployment and support.
 
-I'm currently an SDE 1 at Aiquant Technologies, where I build mobile apps, web apps, backend APIs and blockchain integrations, from planning and architecture with stakeholders to deployment and support.
+I mostly work with React Native, Expo, React, Next.js, Node.js, TypeScript, MySQL and Redis. I also use Java and Spring Boot, and I build on Cardano with Lucid Evolution and MeshJS.
 
-## Technologies
+In my own time I've built an [offline expense tracker](https://github.com/berasumitdev/expense-tracker) for Android, a [proof of concept for Cardano payments](https://github.com/berasumitdev/CardanoPay) between a phone and a desktop wallet, and a [hotel management system](https://github.com/berasumitdev/MiniStay) with microservices.
 
-| Area | What I use |
-| --- | --- |
-| Mobile | React Native, Expo, TypeScript |
-| Web | React.js, Next.js, Tailwind CSS |
-| Backend | Node.js, Express.js, Java, Spring Boot, RabbitMQ |
-| Data | MySQL, PostgreSQL, MongoDB, Redis |
-| Blockchain | Cardano, Lucid Evolution, MeshJS, wallet integration |
-| Cloud and tools | AWS, Docker, Git, Linux |
+Right now I'm preparing for an AWS certification and going deeper into system design, system architecture and DevOps.
 
-## Currently learning
-
-I'm preparing for an AWS certification exam and going deeper into system design, system architecture and DevOps: Kubernetes, Terraform, CI/CD and monitoring.
-
-## Let's connect
-
-[Portfolio](https://sumitbera.netlify.app) | [LinkedIn](https://linkedin.com/in/berasumit611) | [WhatsApp](https://wa.me/berasumit) | [Email](mailto:berasumit611@gmail.com) | [Resume](https://drive.google.com/file/d/13OaUO3EOhXpyr1qQa4YhZsH4NaQTVcLH/view?usp=drive_link)
+[portfolio](https://sumitbera.netlify.app) · [linkedin](https://linkedin.com/in/berasumit611) · [whatsapp](https://wa.me/berasumit) · [email](mailto:berasumit611@gmail.com) · [résumé](https://drive.google.com/file/d/13OaUO3EOhXpyr1qQa4YhZsH4NaQTVcLH/view?usp=drive_link)
