@@ -4,8 +4,8 @@ I'm Sumit, a **full stack software engineer (SDE 1) at [Aiquant Technologies](ht
 
 I mostly work with React Native, Expo, React, Next.js, Node.js, TypeScript, MySQL and Redis. I also use Java and Spring Boot, and I build on Cardano with Lucid Evolution and MeshJS.
 
-In my own time I've built an [offline expense tracker](https://github.com/berasumitdev/expense-tracker) for Android, a [proof of concept for Cardano payments](https://github.com/berasumitdev/CardanoPay) between a phone and a desktop wallet, and a [hotel management system](https://github.com/berasumitdev/MiniStay) with microservices.
+Right now I'm focused on the backend side: system design, architecture, AWS and DevOps. I'm preparing for an AWS certification, and I've started contributing to open source.
 
-Right now I'm preparing for an AWS certification and going deeper into system design, system architecture and DevOps.
+I'm open to consulting, development work and open source projects. If you have something in mind, [send me an email](mailto:berasumit611@gmail.com).
 
 [portfolio](https://sumitbera.netlify.app) · [linkedin](https://linkedin.com/in/berasumit611) · [whatsapp](https://wa.me/berasumit) · [email](mailto:berasumit611@gmail.com) · [résumé](https://drive.google.com/file/d/13OaUO3EOhXpyr1qQa4YhZsH4NaQTVcLH/view?usp=drive_link)
