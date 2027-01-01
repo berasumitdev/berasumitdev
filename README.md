@@ -1,5 +1,6 @@
 ```console
 $ whoami
+sumit
 ```
 
 I'm Sumit, a **full stack software engineer (SDE 1) at [Aiquant Technologies](https://github.com/aiquant4)** ([website](https://aiquantgroup.com)). I build mobile apps, web apps, backend APIs and blockchain integrations, and I like being there for the whole journey: talking with stakeholders, planning, architecture, deployment and support.
